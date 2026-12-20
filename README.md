@@ -1,5 +1,7 @@
 # meetingscribe
 
+[![CI](https://github.com/sharatchandrasai999-sketch/meetingscribe/actions/workflows/ci.yml/badge.svg)](https://github.com/sharatchandrasai999-sketch/meetingscribe/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![License](https://img.shields.io/github/license/sharatchandrasai999-sketch/meetingscribe)
+
 Turn a plain-text meeting transcript (`.txt`, no audio) into a short
 summary and a list of action items with owners and due dates.
 
